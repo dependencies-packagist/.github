@@ -17,7 +17,7 @@
     "require": {
         "jundayw/composer-version-plugin": "^1.0",
         "jundayw/message-pack-codec": "^1.0",
-        "jundayw/passport": "^6.0"
+        "jundayw/passport": "^6.0 || ^7.0"
     },
     "extra": {
         "branch-alias": {
